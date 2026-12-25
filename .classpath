@@ -6,8 +6,8 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
-	<classpathentry kind="lib" path="C:/Users/user/Downloads/University Management System/Jar/jcalendar-tz-1.3.3-4.jar"/>
-	<classpathentry kind="lib" path="C:/Users/user/Downloads/University Management System/Jar/mysql-connector-java-8.0.28.jar"/>
-	<classpathentry kind="lib" path="C:/Users/user/Downloads/University Management System/Jar/rs2xml.jar"/>
+	<classpathentry kind="lib" path="C:/Users/user/Downloads/Student Management System/Jar/jcalendar-tz-1.3.3-4.jar"/>
+	<classpathentry kind="lib" path="C:/Users/user/Downloads/Student Management System/Jar/mysql-connector-java-8.0.28.jar"/>
+	<classpathentry kind="lib" path="C:/Users/user/Downloads/Student Management System/Jar/rs2xml.jar"/>
 	<classpathentry kind="output" path="build/classes"/>
 </classpath>
