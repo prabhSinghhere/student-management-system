@@ -19,12 +19,12 @@ public class Marks extends JFrame implements ActionListener {
         
         getContentPane().setBackground(Color.WHITE);
         
-        JLabel heading = new JLabel("Delhi Technical Univeristy");
+        JLabel heading = new JLabel("Punjabi Univeristy Patiala");
         heading.setBounds(100, 10, 500, 25);
         heading.setFont(new Font("Tahoma", Font.BOLD, 20));
         add(heading);
         
-        JLabel subheading = new JLabel("Result of Examination 2022");
+        JLabel subheading = new JLabel("Result of Examination 2025");
         subheading.setBounds(100, 50, 500, 20);
         subheading.setFont(new Font("Tahoma", Font.BOLD, 18));
         add(subheading);
